@@ -16,3 +16,29 @@ input:focus,select:focus,summary:focus-visible,a:focus-visible,button:focus-visi
 .err{color:#b91c1c;margin:0}.okmsg{background:#dcfce7;border:1px solid #86efac;padding:1rem;border-radius:10px;max-width:460px}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:2rem}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.lamp{height:220px}.nav nav a:not(.btn){display:none}}
+
+/* ===== Professional polish layer (local redesign) ===== */
+:root{--shadow:0 18px 45px rgba(146,64,14,.14)}
+body{font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;text-rendering:optimizeLegibility;background:radial-gradient(700px 420px at 85% -5%,#fde68a55,transparent 60%),var(--bg)}
+.demo-bar{font-weight:700}
+.nav{box-shadow:0 10px 30px rgba(28,25,23,.05);backdrop-filter:blur(10px)}
+.nav strong{font-size:1.35rem;letter-spacing:-.02em}
+.nav a{padding:.45rem .2rem;border-radius:8px;transition:color .18s}.nav a:hover{color:var(--p)}
+.hero{margin-top:1.2rem}
+h1{letter-spacing:-.025em}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 0;padding:0;list-style:none}
+.chips li{background:#fff;border:1px solid #fde68a;color:#92400e;border-radius:99px;padding:.3rem .8rem;font-size:.85rem;font-weight:700}
+.lamp{background:radial-gradient(circle at 62% 34%,#fef3c7 0,#fffbeb 46%,#fff 78%);border:1px solid #fde68a;border-radius:28px;padding:1rem;box-shadow:var(--shadow)}
+.btn{box-shadow:0 8px 20px rgba(180,83,9,.25);transition:.18s}.btn:hover{transform:translateY(-1px)}
+.ghost{transition:.18s;background:#fff}.ghost:hover{border-color:var(--p);color:var(--p)}
+article{transition:.2s;box-shadow:0 2px 10px rgba(28,25,23,.03)}
+article:hover{transform:translateY(-3px);border-color:#fcd34d;box-shadow:var(--shadow)}
+.plan.hl{background:linear-gradient(160deg,#fff,#fffbeb);box-shadow:var(--shadow)}
+.try{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);margin-top:1rem;margin-bottom:1rem}
+input[type=range]{accent-color:var(--p)}
+.glow{box-shadow:inset 0 0 40px rgba(245,158,11,.18)}
+details{transition:.18s}details:hover{border-color:#fcd34d}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.4rem;box-shadow:var(--shadow)}
+footer{background:linear-gradient(135deg,#1c1917,#44403c);color:#e7e5e4;padding:2.2rem 5vw;margin-top:1rem}
+@media(max-width:760px){.lamp{height:240px}section{padding:2rem 5vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
